@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disha | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #dfeee4, #b7d3c1);
+  color: #2f4f3f;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 10px 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #3e6b57;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #6fa88f;
+}
+
+/* HERO */
+#home {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-box {
+  background: rgba(255,255,255,0.85);
+  padding: 60px;
+  border-radius: 25px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero-box h1 {
+  font-size: 42px;
+  letter-spacing: 3px;
+}
+
+.hero-box p {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #4f7c67;
+}
+
+/* SECTIONS */
+section {
+  width: 85%;
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 50px;
+  background: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+  animation: fadeUp 1.2s ease;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #3e6b57;
+}
+
+.card {
+  background: #e8f3ec;
+  padding: 25px;
+  border-radius: 20px;
+  margin-top: 20px;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.08);
+}
+
+/* CONTACT */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input, textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 14px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: 1px solid #b7d3c1;
+  background: #f3faf6;
+  font-family: 'Poppins', sans-serif;
+}
+
+textarea {
+  resize: none;
+  height: 120px;
+}
+
+button {
+  padding: 12px 35px;
+  border: none;
+  border-radius: 30px;
+  background: #6fa88f;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #4f7c67;
+  transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: rgba(255,255,255,0.6);
+  font-weight: 500;
+  margin-top: 60px;
+  color: #3e6b57;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(50px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@media(max-width: 600px) {
+  .hero-box h1 { font-size: 28px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#certificates">Certificates</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home">
+  <div class="hero-box">
+    <h1>DISHA B SEN</h1>
+    <p>B.Sc Data Science Student | Aspiring Data Scientist</p>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Im a  data science student passionate about technology and coding.
+    I enjoy learning new programming languages and building projects that
+    solve real-world problems.
+  </p>
+</section>
+
+<section id="certificates">
+  <h2>Certifications</h2>
+
+  <div class="card">
+    <h3>Infosys Springboard Certification</h3>
+  </div>
+
+  <div class="card">
+    <h3>Celonis Academic Certification</h3>
+  </div>
+
+  <div class="card">
+    <h3>NASSCOM FutureSkills Certification</h3>
+  </div>
+
+  <div class="card">
+    <h3>ICT Academy Certification</h3>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Mini Web Development Project</h3>
+    <p>Created a responsive single-page website using HTML and CSS.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form action="https://formspree.io/f/mreadvvo" method="POST">
+    <input type="text" name="name" placeholder="Enter your name" required>
+    <input type="email" name="email" placeholder="Enter your email" required>
+    <textarea name="message" placeholder="Enter your message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 Disha B Sen | B.Sc Data Science
+</footer>
+
+</body>
+</html>
